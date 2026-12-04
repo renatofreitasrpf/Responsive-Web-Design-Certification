@@ -1,0 +1,20 @@
+Questions
+
+1) What does HTML stand for?
+    d) HyperText Markup Language
+
+2) Which of the following is the correct syntax for a closing tag?
+    c) </p>
+
+3) Which of the following is a valid attribute used inside the img element?
+    a) src
+
+4) Which of the following is an example of a boolean attribute?
+    c) disabled
+
+5) What is the role of an attribute in HTML?
+    a) Attributes provide additional information and help define the behavior for HTML elements.
+
+6) Which of the following is the correct syntax for a boolean attribute?
+    a) <input type="checkbox" checked>
+
