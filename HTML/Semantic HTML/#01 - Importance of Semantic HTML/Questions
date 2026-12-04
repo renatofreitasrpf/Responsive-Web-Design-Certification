@@ -1,0 +1,35 @@
+Questions
+
+1) What does semantic refer to?
+    b) The meaning and structure of words/phrases in a language.
+
+2) Which element does not have semantic meaning?
+    a) div
+
+3) Why should you care about semantic HTML?
+    It improves SEO.
+    It improves accessibility.
+    It improves developer experience.
+    d) All of the above
+
+4) Why is structural hierarchy important?
+    Accessibility
+    SEO
+    So browsers know what we mean
+    d) All of the above
+
+5) Which heading element must precede an h3 element?
+    b) h2
+
+6) How should you create larger text on your page?
+    d) Use the correct structural element, and style it with CSS.
+
+7)Which of the following best describes the difference between presentational and semantic HTML?
+    b) Semantic HTML focuses on content structure, while presentational HTML focuses on appearance.
+
+
+8) Which of the following is an example of presentational HTML?
+    d) Using the center element to center the content.
+
+9) Which of the following is an example of semantic HTML?
+    c) Using the nav element to represent a navigation section.
