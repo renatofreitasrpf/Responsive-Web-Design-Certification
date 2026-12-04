@@ -1,0 +1,28 @@
+Questions
+
+1) How should you scale, or size, your images?
+    a) Your images should be the same scale as the rendered size on the page.
+
+2) Which of the following is NOT a valid image file type?
+    a) TS
+
+3) Which file format uses lossy compression, meaning re-saving or re-compressing it degrades image quality?
+    c) JPG
+
+4) What is the default license for images?
+    a) All rights reserved
+
+5) Which license releases works to the public domain?
+    d) Creative Commons 0
+
+6) How can you find images that you are allowed to use?
+    b) Use websites like Pixabay or Unsplash.
+
+7) What is a raster image?
+    b) An image which stores color data for each pixel.
+
+8) What is a vector image?
+    a) An image which stores paths, lines, points, and curves.
+
+9) How does an SVG store data?
+    d) As XML.
