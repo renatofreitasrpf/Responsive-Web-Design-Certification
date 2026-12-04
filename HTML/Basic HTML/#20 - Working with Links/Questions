@@ -1,0 +1,37 @@
+Questions
+
+1) How many current target values are there to choose from?
+    b) 4
+
+2) Where will a link with target="_blank" open?
+    a) In a new window or tab.
+
+3) What is the default behavior when you do not set a target?
+    c) Opens in the same window or tab.
+
+4) What are the two types of paths?
+    d) Absolute and relative paths.
+
+5) How do you link to a resource available only on the internet?
+    a) Absolute URL.
+
+6) Which protocol is used for an absolute URL on a local machine?
+    c) file://
+
+7)Which option is an absolute path?
+    a) /public/styles.css
+
+8) Which option is a relative path to the current directory?
+    b) ./script.js
+
+9) Which option is a relative path to the parent directory?
+    c) ../src/nav.html
+
+10) What is the default state of a link?
+    a) :link
+
+11)  Which state applies while a user is clicking the link?
+    d) :active
+
+12) In what order should you style your links?
+    d) link, visited, hover, focus, active.
