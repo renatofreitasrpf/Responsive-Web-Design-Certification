@@ -1,0 +1,33 @@
+Questions
+
+1) What is the role of the link element in HTML?
+    d) It is used to link to external resources like stylesheets and site icons.
+
+2) What is the role of the rel attribute inside the link element?
+    b) It is used to specify the relationship between the linked resource and the HTML document.
+
+3) What is a favicon?
+    c) A small icon typically displayed in the browser tab next to the site title.
+
+4) Where would you set the character encoding for your page?
+    c) A meta element in the head.
+
+5) Where would you set the language for your page?
+    a) In the opening html tag.
+
+6) What purpose does a boilerplate serve?
+    - Provides a starting structure for your websites.
+    - Ensures you are not missing any essential elements.
+    - Allows you to get started writing the content of your page faster.
+    d) All of the above.
+
+7) Which attribute is used to set the UTF-8 character encoding for HTML documents?
+    c) charset
+
+8) What is character encoding?
+    a) A method computers use to store characters as data.
+
+9) How many bits are in a byte?
+    d) 8
+
+
