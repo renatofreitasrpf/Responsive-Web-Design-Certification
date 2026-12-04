@@ -1,0 +1,36 @@
+Questions
+
+1) Which HTML element is used for displaying extended quotations from other sources?
+    b) blockquote
+
+2) What is the purpose of the cite element in HTML?
+    c) To mark up the title of a referenced creative work.
+
+3) Which HTML attribute is used to specify the source of a quotation in a block or inline quotation element?
+    d) cite
+4)Which HTML element is used to indicate an abbreviation or acronym?
+    a) abbr
+
+5) What is the primary purpose of the abbr element?
+    b) To indicate an abbreviation or acronym and provide additional information.
+
+6) What attribute can be used within the abbr element to provide the full form of an acronym or abbreviation?
+    c) title
+
+7) What is the purpose of the address element?
+    b) It's used to represent contact information for a section on a web page.
+
+8) What is the mailto link used for?
+    d) It's used to allow users to open a new email within their preferred email client.
+
+9) What is a downside to using mailto links?
+    a) These links are a target for spammers to send emails to users.
+
+10) What does the datetime attribute in the time element help with?
+    b) It translates dates and times into a machine-readable format.
+
+11) What is the correct format for the datetime attribute value according to ISO 8601?
+    a) YYYY-MM-DDTHH:MM:SS
+
+12) What does the capital 'T' in the ISO 8601 datetime value represent?
+    b) The separator between date and time.
