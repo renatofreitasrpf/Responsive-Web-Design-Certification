@@ -1,0 +1,66 @@
+Basic HTML Quiz
+To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
+
+1. Which of the following is NOT a correct statement about absolute and relative paths?
+    b) Relative paths cannot use .. to move up directories, but absolute paths can.
+
+2. Which of the following is NOT a valid target attribute value in an a tag?
+    a) _main
+
+3. What is the purpose of the controls attribute in the audio element?
+    a) It adds built-in playback controls like play, pause, and volume adjustment.
+    
+4. Which of the following elements improves SEO by providing a brief description of the web page?
+    a) <meta
+    name="description"
+    content="Discover expert tips and techniques for gardening in small spaces, choosing the right plants, and maintaining a thriving garden."
+    />
+    
+5. What does <meta charset="utf-8" /> do?
+    a) Defines the character encoding to ensure proper text display.
+    
+6. What is the difference between link and script elements in HTML?
+    b) link is used to add styles from an external CSS file, while script is used to run JavaScript code.
+   
+7. Which of the following statements about HTML classes and IDs is incorrect?
+    c) id names cannot contain underscores and must be unique.
+
+8. Which of the following statements about HTML heading elements is true?
+    d) The text size decreases from h1 to h6.
+
+9. Which statement is incorrect about HTML elements?
+    a) Void elements contain content and only have a start tag.
+    
+10. Which of the following statements about void elements in HTML is true?
+    c) Both <img> and <img/> are acceptable in modern HTML.
+
+11. What is the primary purpose of comments in programming?
+    c) To leave notes for yourself and other developers in the code.
+
+12. Which target attribute opens a link in the same browsing context as the current one?
+    c) _self
+
+13. What is the purpose of the em element in HTML?
+    b) To convey stress emphasis by making text italic.
+    
+14. What does the strong element do in HTML?
+    c) Makes text bold to show importance.
+
+15. What is the main difference between the figure and figcaption elements in HTML?
+    a) figure groups related content like images or diagrams, while figcaption provides a caption for that content.
+    
+16. Why are HTML entities used?
+    a) To represent reserved characters like < and & in HTML.
+    
+17. Which of the following statements about Open Graph tags is correct?
+    b) The og:title property sets the title that appears when content is shared on social media.
+
+18. Which of the following statements about image formats is incorrect?
+    d) PNG and JPG are the best formats for optimized images today.
+
+19. What does the loop attribute do in the audio element?
+    c) Repeats the audio continuously.
+
+20. Which of the following best describes an HTML boilerplate?
+    a) A predefined template containing essential HTML structure for web development.
+    
