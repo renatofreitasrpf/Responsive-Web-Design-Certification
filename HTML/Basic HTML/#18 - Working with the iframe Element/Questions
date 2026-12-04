@@ -1,0 +1,20 @@
+Questions
+
+1) What can you style in a replaced element?
+    b) The layout or positioning.
+
+2) What is a replaced element replaced with?
+    a) An external object.
+
+3) Which of these is a replaced element?
+    c) iframe
+
+4) What does iframe mean?
+    C) Inline frame.
+
+5) Which attribute of the iframe element specifies the location of what you want to embed?
+    a) src
+
+6) Which attribute of the iframe element do you use instead of src if you want to embed direct HTML?
+    d) srcdoc
+
