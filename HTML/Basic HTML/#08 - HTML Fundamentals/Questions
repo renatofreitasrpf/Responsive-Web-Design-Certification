@@ -1,0 +1,37 @@
+Questions
+
+1) What semantic meaning does a div element have?
+    d) The div element has no semantic meaning.
+
+2) When is it most appropriate to use a div element in your HTML?
+    b) When grouping related content for styling purposes.
+
+3) Which of the following HTML elements is commonly used to group content into distinct sections?
+    a) section
+
+4) When should you use an id versus a class?
+    b) Use an id when you need a unique identifier for a specific element, and use a class when you want to apply styles or behavior to multiple elements.
+
+5) What happens if you use the same id more than once in your HTML?
+    a) It can lead to unwanted results and issues when trying to apply styles or targeting an element in JavaScript.
+
+6) Which of the following is NOT a correct value for the id attribute?
+    d) id="main heading"
+
+7) What is an HTML entity (character reference)?
+    d) A set of characters used to represent a reserved character in HTML.
+
+8) What are the three types of character references?
+    c) Named, Decimal numeric, and Hexadecimal numeric character references.
+
+9) Which of the following is the correct syntax for a named character reference?
+    a)&amp;
+
+10) Which attribute is used to link to an external JavaScript file?
+    d) The src attribute.
+
+11) What is separation of concerns?
+    b)A design principle where you separate your programs into distinct sections and have each section address a separate concern.
+
+12) Which of the following is the correct syntax for linking to an external JavaScript file?
+    c) <script src="path-to-javascript-file.js"></script>
