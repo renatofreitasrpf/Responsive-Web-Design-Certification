@@ -1,0 +1,11 @@
+Questions
+
+1) What attribute allows the audio to start in a muted state?
+    d) muted
+
+2) Which attribute lets you see the play and pause buttons?
+    b) controls
+
+3) What is the purpose of the poster attribute in the video element?
+    c) To display an image while the video is downloading.
+
