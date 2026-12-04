@@ -1,0 +1,29 @@
+Questions
+
+1) Which HTML element is used to differentiate text from its surrounding content without conveying specific importance?
+    c) i
+
+2) When should you use CSS instead of the i or em elements?
+    b) When you want to display text in italics for presentational purposes only.
+
+3) What is the primary difference between i and em?
+    b) i indicates that the text differs from the surrounding content, while em emphasizes important text.
+
+4)Which HTML element is used to draw attention to a specific part of the text without conveying specific importance?
+    d) b
+
+5) Which HTML element is used to indicate text that is specially important or urgent?
+    a) strong
+
+6) What is the primary difference between b and strong?
+    b) b is for visual emphasis, while strong is for emphasizing importance.
+
+7) Which HTML tag is used to define an entire description list?
+    c) dl
+
+8) Which HTML tag is used to represent a term in a description list?
+    b) dt
+
+9) Which HTML tag is used to define or provide more details about a term in a description list?
+    c) dd
+
