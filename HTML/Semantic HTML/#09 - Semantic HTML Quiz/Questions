@@ -1,0 +1,66 @@
+Semantic HTML Quiz
+To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
+
+1. Which of the following is NOT an example of a presentational HTML element?
+    a) article
+
+2. Which of the following elements is used to represent a single line of code in HTML?
+    b) code
+
+3. What is the difference between the strong and b elements?
+    b) The b element is commonly used to highlight keywords in summaries while the strong element emphasizes text that is crucial, or urgent.
+
+4. Which of the following is the correct way to use to emphasize a piece of text?
+    d)  <p>
+            Never give up on <em>your</em> dreams.
+        </p>
+
+5. Which of the following elements is used to bring attention to text that is not important for the meaning of the content?
+    a) small
+    
+6. When should you use CSS instead of the i or em elements?
+    d) When you want to display text in italics for presentational purposes only.
+
+7. Which of the following elements is used to represent a span of inline text which should be rendered in a way that indicates that it has a non-textual annotation?
+    d) u
+
+8. Which of the following is the correct way to represent a section quoted from another source?
+    c) <blockquote cite="https://www.freecodecamp.org/news/learn-to-code-book/">
+  "Can you imagine what it would be like to be a successful developer? To have built software systems that people rely upon?"
+</blockquote>
+
+9. Which of the following elements is used to mark up the title of a referenced creative work like a book?
+    a) cite
+
+10. What is the role of the q element?
+    b) It represents a short inline quotation.
+
+11. Which of the following is used to display abbreviations and acronyms in HTML?
+    c) <p><abbr>HTML</abbr> is the foundation of the web.</p>
+
+12. What is the role of the title attribute inside of the abbreviation element?
+    c) It is used to help users understand what this acronym means.
+
+13. Which of the following elements is used to represent contact information on the web page?
+    b) address
+
+14. What is the role of the datetime attribute in the time element?
+    c) It is used to represent dates and times in a machine-readable format.
+
+15. Which of the following is used to display a piece of text as a superscript?
+    b) <p>2<sup>2</sup> (2 squared) is 4.</p>
+
+16. Which of the following is NOT a common use case for using the subscript (sub) element?
+    c) displaying dates
+
+17. What is the role of the s element?
+    c) It is used to represent when text is no longer accurate or relevant.
+
+18. Which of the following is NOT a common use case for using the superscript element?
+    b) chemical formulas
+
+19. What is the role of the ruby element?
+    a) It represents small text shown above or below the main text.
+
+20. Which of the following elements is used as a fallback for browsers lacking support for displaying ruby annotations?
+    d) rp
