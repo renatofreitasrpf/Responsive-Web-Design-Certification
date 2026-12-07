@@ -1,0 +1,37 @@
+Questions
+
+1) What is the role of the for attribute inside the label element?
+    b) It's used to explicitly associate a label with an input.
+
+2) Which of the following is a correct value for the type attribute used inside inputs?
+    d) text
+
+3) What is the role of the placeholder attribute inside the input element?
+    a) It is used to provide a hint or example text within an input field.
+
+4)Which of the following is NOT a valid value for the type attribute inside buttons?
+    a) src
+
+5) What is the role of type="reset" inside the button element?
+    c) It resets the form.
+
+6) What is another element you can use to represent a button?
+    d) input
+
+7)What is the purpose of the minlength and maxlength attributes inside inputs?
+    b) They're used to set the minimum and maximum length in characters for the input.
+
+8) Which attribute is used to ensure that an input field is marked as required?
+    a) required
+
+9) What happens if you try to submit a value without an @ sign for the email input?
+    d) The browser will show an alert message that the input is missing the @ sign.
+
+10) Which attribute is used to disable an input?
+    d) disabled
+
+11) Which attribute is used to mark an input read only?
+    b) readonly
+
+12) When does the focus state occur?
+    c) When the user clicks on an input or selects it using the Tab key to focus it.
